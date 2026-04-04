@@ -7,6 +7,7 @@ import CompareView from "@/components/CompareView";
 import ValidateView from "@/components/ValidateView";
 import ExportView from "@/components/ExportView";
 import TemplatesView from "@/components/TemplatesView";
+import GroupView from "@/components/GroupView";
 
 export default function Home() {
   const activeTab = useEnvStore((s) => s.activeTab);
@@ -20,6 +21,7 @@ export default function Home() {
         {activeTab === "validate" && <ValidateView />}
         {activeTab === "export" && <ExportView />}
         {activeTab === "templates" && <TemplatesView />}
+        {activeTab === "groups" && <GroupView />}
       </main>
       <footer className="text-center pb-6 text-xs text-zinc-400 dark:text-zinc-600">
         100% client-side — no data ever leaves your browser

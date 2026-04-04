@@ -10,6 +10,7 @@ const tabs: { id: Tab; label: string }[] = [
   { id: "validate", label: "Validate" },
   { id: "export", label: "Export" },
   { id: "templates", label: "Templates" },
+  { id: "groups", label: "Groups" },
 ];
 
 export default function Header() {

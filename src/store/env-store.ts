@@ -5,7 +5,7 @@ import {
   ValidationIssue,
 } from "@/lib/env-parser";
 
-type Tab = "editor" | "compare" | "validate" | "export" | "templates";
+type Tab = "editor" | "compare" | "validate" | "export" | "templates" | "groups";
 
 interface EnvStore {
   // State
